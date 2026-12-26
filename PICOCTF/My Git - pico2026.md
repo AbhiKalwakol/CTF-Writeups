@@ -1,5 +1,6 @@
-![!IMAGE](MYGIT.png)
-
+<p align="center">
+<img src="src/MYGIT.png" alt="Alt text" width="300">
+</p>
 
 # Given command to download repo and a password
 
@@ -99,3 +100,4 @@ To ssh://chatelaine.cylabacademy.net:35171/git/challenge.git
    0afb83e..e853043  master -> master
 
 kali@kali:~/saved_files/challenge$ 
+
