@@ -1,5 +1,4 @@
-
-![[7121e20ef74dd1b2ca3e65f3a86143a8bf79c0788472222cea69bd1577c6dfd0.png|515]]
+![!IMAGE](MYGIT.png)
 
 
 # Given command to download repo and a password
